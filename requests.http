@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:3000
+@id = 1
+
+### List products
+GET {{baseUrl}}/api/product
+
+### Create product
+POST {{baseUrl}}/api/product
+Content-Type: application/json
+
+{"name":"Laptop ASUS","price":7500000}
+
+### Product detail
+GET {{baseUrl}}/api/product/{{id}}
+
+### Replace product
+PUT {{baseUrl}}/api/product/{{id}}
+Content-Type: application/json
+
+{"name":"Laptop Lenovo","price":8000000}
+
+### Update price only
+PATCH {{baseUrl}}/api/product/{{id}}
+Content-Type: application/json
+
+{"price":8500000}
+
+### Delete product
+DELETE {{baseUrl}}/api/product/{{id}}
+

@@ -14,6 +14,7 @@ cp .env.example .env
 
 ```dotenv
 PORT=3000
+HOST_PORT=3000
 DB_HOST=db
 DB_PORT=3306
 DB_USERNAME=root
@@ -32,7 +33,7 @@ docker compose up --build
 
 Compose akan membuat database `ecommerce` dan tabel `products` secara otomatis saat MySQL pertama kali dimulai. Data MySQL disimpan di Docker volume `mysql_data` agar tetap ada setelah container dihentikan.
 
-API tersedia di `http://localhost:3000`; health check tersedia di `GET /up`. Hentikan container dengan `Ctrl+C`, atau jalankan `docker compose down`. Perintah `docker compose down -v` juga menghapus volume dan seluruh data database.
+API tersedia di `http://localhost:3000`; health check tersedia di `GET /up`. Jika port host 3000 sudah digunakan, ubah `HOST_PORT` di `.env` (misalnya menjadi `3001`); API tetap mendengarkan di port 3000 di dalam container. Hentikan container dengan `Ctrl+C`, atau jalankan `docker compose down`. Perintah `docker compose down -v` juga menghapus volume dan seluruh data database.
 
 ## Menjalankan tanpa Docker (opsional)
 

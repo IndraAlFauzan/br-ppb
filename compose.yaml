@@ -22,7 +22,7 @@ services:
       DB_HOST: db
       DB_ALLOW_PUBLIC_KEY_RETRIEVAL: 'true'
     ports:
-      - "${PORT:-3000}:3000"
+      - "${HOST_PORT:-3000}:3000"
     depends_on:
       db:
         condition: service_healthy

@@ -29,6 +29,6 @@ export function databaseOptions(
     migrations: [InitialSchema1760000000000],
     migrationsTableName: 'typeorm_migrations',
     synchronize: false,
-    migrationsRun: false,
+    migrationsRun: true,
   };
 }
